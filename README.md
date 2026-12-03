@@ -17,7 +17,13 @@ Here is the output given during the Image Preprocessing stage.
 ![Example Canny Edge Detection Output Image](https://raw.githubusercontent.com/selim389/Minesweeper-Solver/refs/heads/main/cannyedge.png)
 
 ## Data Extraction
+Here is the first output given during the Data Extraction stage.
 
+![Example Data Extraction Output Image](https://raw.githubusercontent.com/selim389/Minesweeper-Solver/refs/heads/main/Data1.png)
+
+Here is the second output given during the Data Extraction stage; A readable version of the given input image.
+
+![Example Data Extraction Output Image](https://raw.githubusercontent.com/selim389/Minesweeper-Solver/refs/heads/main/Data2.png)
 
 ## Logic Application & Output
 Here is the final output, giving the solved $16 \times 16$ 2d array.
